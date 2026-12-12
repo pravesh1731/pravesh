@@ -9,7 +9,23 @@ const playStore = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 // from the resume.
 const experiences = [
   {
-    period: "Oct 2025 — Present",
+    period: "Nov 2026 — Present",
+    role: "Flutter Developer Intern",
+    company: "HealthTick (Yoboshu Pvt. Ltd.)",
+    location: "Noida, India",
+    type: "Internship",
+    highlights: [
+      "Building and shipping features for the HealthTick Flutter app",
+      "Turning designs into responsive, production-ready screens",
+    ],
+    stack: ["Flutter", "Dart", "Firebase"],
+    links: [
+      { kind: "play", label: "HealthTick app", href: playStore("in.yoboshu.yoboshu") },
+      { kind: "website", label: "myhealthtick.com", href: "https://myhealthtick.com/" },
+    ],
+  },
+  {
+    period: "Oct 2025 — Oct 2026",
     role: "Software Developer",
     company: "Thaiseva",
     location: "Thailand",

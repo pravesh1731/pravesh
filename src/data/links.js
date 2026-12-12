@@ -1,6 +1,6 @@
 // Profile links used across the site.
 export const RESUME_URL =
-  "https://drive.google.com/file/d/1Y8N5VuAqGAGXBvTrkk8JLaW_hJw5Zr0h/view?usp=drive_link";
+  "https://drive.google.com/file/d/1gA5KQ-N-JljDhdbpQP1xB_HTpGvwy6WN/view?usp=sharing";
 
 export const EMAIL = "pravesh4531@gmail.com";
 export const GITHUB_URL = "https://github.com/pravesh1731";

@@ -11,7 +11,7 @@ const expertise = [
     level: "Primary focus",
     primary: true,
     icon: Smartphone,
-    proof: "Flutter in all 7 roles, with 5+ apps live on the Play Store and App Store.",
+    proof: "Flutter in all 8 roles, with 5+ apps live on the Play Store and App Store.",
     logos: ["Flutter", "Dart", "Kotlin", "Jetpack Compose", "Swift"],
     keywords: ["Riverpod", "BLoC", "GetX", "Payments", "TestFlight"],
   },

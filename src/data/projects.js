@@ -13,6 +13,15 @@ import digistallWeb from "../assets/projects/digistall-web.png";
 import woozieeWeb from "../assets/projects/wooziee-web.png";
 import vakyWeb from "../assets/projects/vaky-web.png";
 import agridirectImg from "../assets/projects/agridirect.png";
+import upjansamvadWeb from "../assets/projects/upjansamvad-web.webp";
+import navyugWeb from "../assets/projects/navyug-web.webp";
+import winntrixWeb from "../assets/projects/winntrix-web.webp";
+import healthtickWeb from "../assets/projects/healthtick-web.webp";
+import healthtickApp1 from "../assets/projects/healthtick-app-1.webp";
+import healthtickApp2 from "../assets/projects/healthtick-app-2.webp";
+import healthtickApp3 from "../assets/projects/healthtick-app-3.webp";
+import healthtickApp4 from "../assets/projects/healthtick-app-4.webp";
+import securemeCover from "../assets/projects/secureme-cover.webp";
 
 // Details page URL (HTML5 route, see App.jsx).
 export const projectPath = (slug) => `/projects/${slug}`;
@@ -28,6 +37,55 @@ const playStore = (id) => `https://play.google.com/store/apps/details?id=${id}`;
 //   tech logos. `screens` (app screenshots) appear on the details page only.
 // - `architecture`: layers drawn left to right on the details page.
 export const projects = [
+  {
+    slug: "healthtick",
+    category: "HealthTech · Mobile",
+    title: "HealthTick",
+    tag: "Current role",
+    summary:
+      "Weight-loss app powered by behavioural science and AI, with an AI food scanner, daily lessons and personal health coaches.",
+    highlights: [
+      "50K+ downloads, rated 4.9★",
+      "AI food scanner (1.1M+ foods)",
+      "1,000+ interactive lessons",
+      "Coach chat & community rooms",
+    ],
+    techStack: ["Flutter", "Dart", "Firebase"],
+    live: [
+      { kind: "play", label: "Play Store", href: playStore("in.yoboshu.yoboshu") },
+      { kind: "website", label: "Website", href: "https://myhealthtick.com/" },
+    ],
+    github: null,
+    links: [],
+    image: healthtickWeb,
+    screens: [healthtickApp1, healthtickApp2, healthtickApp3, healthtickApp4],
+
+    overview: [
+      "HealthTick is a weight-loss program built on behavioural science rather than strict diets. In 5–10 minutes a day, members build healthier habits around food, activity, sleep and stress, guided by bite-sized lessons, trackers and a personal health coach. It has 50K+ downloads and a 4.9★ rating on the Play Store.",
+      "I joined HealthTick (Yoboshu Pvt. Ltd.) in November 2026 as a Flutter Developer Intern, working on the mobile app with Flutter and Firebase.",
+    ],
+    platforms: ["Flutter app", "Website"],
+    features: [
+      "AI food scanner: snap a meal to log it",
+      "Food Zone analysis with a 1.1M+ item food database",
+      "1,000+ interactive lessons on habits, sleep & stress",
+      "Progress tracking & personal health insights",
+      "Water & step tracking with Health Connect sync",
+      "Community rooms of 30 members for accountability",
+      "Chat with a personal health coach",
+      "Maintenance mode after reaching the goal weight",
+    ],
+    architecture: [
+      { layer: "Client", items: ["Flutter app", "Website"] },
+      { layer: "Backend", items: ["Firebase"] },
+      { layer: "Integrations", items: ["AI food recognition", "Health Connect (steps)"] },
+    ],
+    stackDetails: [
+      { name: "Flutter", use: "Cross-platform mobile app" },
+      { name: "Dart", use: "App language" },
+      { name: "Firebase", use: "Backend services for the app" },
+    ],
+  },
   {
     slug: "thaiseva",
     category: "Travel · Mobile & Web",
@@ -308,6 +366,198 @@ export const projects = [
       { name: "TypeScript", use: "Type-safe code across the app" },
       { name: "MongoDB", use: "Site and booking data" },
       { name: "Vercel", use: "Hosting and deployments" },
+    ],
+  },
+  {
+    slug: "up-jansamvad-news",
+    category: "News & Media · Web",
+    title: "UP Jansamvad News",
+    tag: "Client project",
+    summary:
+      "Bilingual Hindi-English news portal for Uttar Pradesh, with district news, reporter onboarding and a full newsroom admin.",
+    highlights: [
+      "Hindi & English news portal",
+      "District-wise news & search",
+      "Reporter sign-up, ID cards & approvals",
+      "Newsroom admin with polls & ads",
+    ],
+    techStack: ["React", "TailwindCSS", "Node.js", "Express", "Vercel"],
+    live: [{ kind: "website", label: "Website", href: "https://www.upjansamvadnews.in/" }],
+    github: null,
+    links: [],
+    image: upjansamvadWeb,
+    screens: [],
+
+    overview: [
+      "UP Jansamvad News is a Hindi-first digital news portal covering Uttar Pradesh, with stories from politics, crime, education, health, sports, business and every district of the state. Readers can switch between Hindi and English, search by news, district or topic, and follow a live stream of the latest headlines.",
+      "Behind the site, a newsroom admin panel runs the whole publication: editors approve and publish articles, manage categories, comments and corrections, and handle reporters from sign-up to ID cards and joining letters, along with polls, notices, pop-ups and ads.",
+    ],
+    platforms: ["Public news website", "Reporter portal", "Newsroom admin panel", "REST API backend"],
+    features: [
+      "Hindi / English language switch",
+      "Category & district-wise news",
+      "Search across news, districts and topics",
+      "Live latest-news feed",
+      "\"Become a reporter\" sign-up with approvals",
+      "Reporter ID cards & joining letters",
+      "Polls, notices & notifications",
+      "Ads, pop-ups, comments & corrections management",
+    ],
+    architecture: [
+      { layer: "Client", items: ["React website (Vite)", "Reporter portal", "Admin panel"] },
+      { layer: "API", items: ["Node.js + Express REST API", "Role-based admin access"] },
+      { layer: "Hosting", items: ["Vercel"] },
+    ],
+    stackDetails: [
+      { name: "React", use: "News website, reporter portal and admin panel" },
+      { name: "TailwindCSS", use: "Responsive styling across the site" },
+      { name: "Node.js", use: "Backend runtime" },
+      { name: "Express", use: "REST API for articles, reporters and admin tools" },
+      { name: "Vercel", use: "Hosting and deployments" },
+    ],
+  },
+  {
+    slug: "navyug-medical-center",
+    category: "Healthcare · Web",
+    title: "Navyug Medical Center",
+    tag: "Client project",
+    summary:
+      "Website for a multi-speciality hospital in Basti, with a live OPD board, doctor timings, appointment booking and an admin panel.",
+    highlights: [
+      "Live \"Today in OPD\" doctor board",
+      "Appointment booking",
+      "Doctor, department & treatment search",
+      "English & Hindi, with admin panel",
+    ],
+    techStack: ["React", "TailwindCSS", "Vercel"],
+    live: [{ kind: "website", label: "Website", href: "https://www.navyugmedicalcenter.in/" }],
+    github: null,
+    links: [],
+    image: navyugWeb,
+    screens: [],
+
+    overview: [
+      "Navyug Medical Center is a multi-speciality hospital on Malviya Road, Basti, serving families since 1982 with surgery, orthopaedics, maternity, child care and diagnostics. The website helps patients find the right doctor, see who is in OPD right now and book an appointment.",
+      "A live OPD board shows each doctor's timings for the day, patients can search doctors, departments and treatments, check medicine stock and insurance, and the hospital team keeps doctors, departments, blog posts and testimonials up to date from an admin panel.",
+    ],
+    platforms: ["Hospital website", "Admin panel"],
+    features: [
+      "Live \"Today in OPD\" board & weekly timetable",
+      "Online appointment booking",
+      "Search by doctor, department or treatment",
+      "Doctor profiles with qualifications & timings",
+      "Medicine stock & insurance / cashless checks",
+      "English & Hindi language switch",
+      "24×7 emergency & ambulance contacts",
+      "Admin for doctors, departments, blog & testimonials",
+    ],
+    architecture: [
+      { layer: "Client", items: ["React website (Vite)", "Admin panel"] },
+      { layer: "Content", items: ["Doctors & OPD timings", "Departments, blog & testimonials"] },
+      { layer: "Hosting", items: ["Vercel", "Google Analytics"] },
+    ],
+    stackDetails: [
+      { name: "React", use: "Hospital website and admin panel" },
+      { name: "TailwindCSS", use: "Responsive, accessible styling" },
+      { name: "Vercel", use: "Hosting and deployments" },
+    ],
+  },
+  {
+    slug: "winntrix",
+    category: "IT Agency · Web",
+    title: "WinNtrix",
+    tag: "Agency website",
+    summary:
+      "Website for WinNtrix, an IT services agency: services, AI offerings, a filterable portfolio and lead capture for free consultations.",
+    highlights: [
+      "Animated, modern landing page",
+      "20+ service & AI-solution pages",
+      "Web & app portfolio showcase",
+      "Consultation & contact lead capture",
+    ],
+    techStack: ["React", "TailwindCSS", "Vercel"],
+    live: [{ kind: "website", label: "Website", href: "https://winntrix.com/" }],
+    github: null,
+    links: [],
+    image: winntrixWeb,
+    screens: [],
+
+    overview: [
+      "WinNtrix is an IT services agency that helps local businesses and startups grow with web, mobile, SaaS and AI solutions. Its website is the agency's main sales tool: it explains what the team does, shows past work and turns visitors into leads.",
+      "The site covers web and mobile development, SaaS, UI/UX, digital marketing and a full AI section (generative AI, LLMs, chatbots, AI agents and ML), each with its own page, plus a portfolio of delivered projects split into web and app work, a news section and contact forms.",
+    ],
+    platforms: ["Agency website", "Service & AI-solution pages", "Portfolio", "Contact & consultation forms"],
+    features: [
+      "Animated hero and section transitions",
+      "Service pages: web, mobile, SaaS, UI/UX, CMS, marketing",
+      "AI integration pages: Gen AI, LLMs, chatbots, AI agents, ML",
+      "Portfolio filtered by web and app projects",
+      "Process, team and \"why choose us\" sections",
+      "News section",
+      "Free consultation & contact forms",
+      "Responsive layout across devices",
+    ],
+    architecture: [
+      { layer: "Client", items: ["React single-page app", "React Router pages"] },
+      { layer: "UI", items: ["Tailwind CSS", "Scroll & hero animations"] },
+      { layer: "Hosting", items: ["Vercel"] },
+    ],
+    stackDetails: [
+      { name: "React", use: "Single-page agency website" },
+      { name: "TailwindCSS", use: "Styling and responsive layout" },
+      { name: "Vercel", use: "Hosting and deployments" },
+    ],
+  },
+  {
+    slug: "secure-me",
+    category: "Security · Mobile & Web",
+    title: "Secure-Me",
+    summary:
+      "End-to-end encrypted file sharing: files are encrypted on the device for one recipient and never uploaded.",
+    highlights: [
+      "AES-256-GCM + RSA-OAEP hybrid encryption",
+      "Keys generated on the device",
+      "Share .sme files over any channel",
+      "Android, iOS, web & macOS",
+    ],
+    techStack: ["Flutter", "Dart", "Firebase", "Firestore"],
+    live: [
+      {
+        kind: "apk",
+        label: "APK",
+        href: "https://drive.google.com/file/d/16klOSA_qV2gLxZY-MvfNG4qrReTDIlJs/view?usp=drive_link",
+      },
+    ],
+    github: "https://github.com/pravesh1731/secure_me",
+    links: [],
+    image: securemeCover,
+    screens: [],
+
+    overview: [
+      "Secure-Me lets you encrypt a text message, image, audio file, video or document for one specific person. The app turns it into a portable .sme package that you can send any way you like (WhatsApp, email or USB), and only the recipient's private key can open it. Files are never uploaded: all encryption and decryption happen on the device.",
+      "Each user gets a 2048-bit RSA key pair generated on sign-up, published to a public-key directory in Firestore. Content is encrypted with AES-256-GCM and the key is wrapped with the recipient's RSA public key, and the private key is backed up encrypted with the user's password so it works on every device they sign in on.",
+    ],
+    platforms: ["Flutter app (Android & iOS)", "Web", "macOS"],
+    features: [
+      "Encrypt text, images, audio, video & documents",
+      "Hybrid AES-256-GCM + RSA-OAEP (SHA-256) encryption",
+      "On-device 2048-bit RSA key generation",
+      "Public-key directory: find recipients by email",
+      "Integrity checks with the GCM tag and SHA-256",
+      "Key fingerprints & key-change warnings",
+      "Password-encrypted key backup (PBKDF2 + AES-GCM)",
+      "Password change, recovery & key rotation",
+    ],
+    architecture: [
+      { layer: "Client", items: ["Flutter app (Android, iOS, web, macOS)", "On-device crypto (PointyCastle / WebCrypto)"] },
+      { layer: "Backend", items: ["Firebase Auth", "Cloud Firestore key directory & vault", "Firestore security rules"] },
+      { layer: "Output", items: [".sme encrypted package", "Shared over any channel"] },
+    ],
+    stackDetails: [
+      { name: "Flutter", use: "One codebase for Android, iOS, web and macOS" },
+      { name: "Dart", use: "App and cryptography code" },
+      { name: "Firebase", use: "Email/password sign-in" },
+      { name: "Firestore", use: "Public-key directory, encrypted key vault and contacts" },
     ],
   },
   {

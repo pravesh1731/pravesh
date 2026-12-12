@@ -11,10 +11,16 @@ import { Card, Heading } from "../Common/Common";
 
 const roles = [
   {
+    title: "Flutter Developer Intern",
+    company: "HealthTick (Yoboshu Pvt. Ltd.)",
+    startDate: "Nov 2026",
+    endDate: "Present",
+  },
+  {
     title: "Software Developer",
     company: "Thaiseva",
     startDate: "Oct 2025",
-    endDate: "Present",
+    endDate: "Oct 2026",
   },
   {
     title: "Flutter Developer Intern",
@@ -82,7 +88,7 @@ const AboutMe = () => {
 
           <p className="text-sm leading-6 text-zinc-600">
             With <span className="font-semibold text-zinc-900">2+ years of overall experience</span> across{" "}
-            <span className="font-semibold text-zinc-900">7 roles & internships</span> in India and Thailand, I bridge mobile and web engineering from first prototype to production release. I specialize in cross-platform Flutter & native iOS apps, modern full-stack web platforms, and cloud infrastructure.
+            <span className="font-semibold text-zinc-900">8 roles & internships</span> in India and Thailand, I bridge mobile and web engineering from first prototype to production release. I specialize in cross-platform Flutter & native iOS apps, modern full-stack web platforms, and cloud infrastructure.
           </p>
 
           {/* Experience Breakdown Badges */}
@@ -148,7 +154,7 @@ const AboutMe = () => {
                 href="#experience"
                 className="group inline-flex items-center gap-1.5 text-xs font-medium text-zinc-600 transition-colors hover:text-zinc-950"
               >
-                <span>Explore all 7 roles & documents</span>
+                <span>Explore all 8 roles & documents</span>
                 <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
               </a>
             </div>

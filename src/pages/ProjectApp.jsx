@@ -11,7 +11,7 @@ const ProjectApp = () => {
   return (
     <section id="projects">
       <Heading
-        title="Projects"
+        title="My Work"
         subtitle="Client platforms and production apps. Open any project for the full breakdown."
       />
 

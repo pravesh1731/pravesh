@@ -12,7 +12,7 @@ const socials = [
 ];
 
 const facts = [
-  { value: "7", label: "Roles & internships" },
+  { value: "8", label: "Roles & internships" },
   { value: "25+", label: "Projects Worked" },
   { value: "10+", label: "Apps live in stores" },
   { value: "2", label: "Countries · India & Thailand" },
@@ -52,7 +52,10 @@ const Hero = () => {
           </p>
 
           <p className="mx-auto mt-5 max-w-xl leading-7 text-zinc-600 sm:mx-0">
-            I build and ship production-grade mobile apps with{" "}
+            With{" "}
+            <span className="font-medium text-zinc-900">2+ years of experience</span>{" "}
+            in mobile and web development, I build and ship production-grade
+            apps with{" "}
             <span className="font-medium text-zinc-900">Flutter, Android & iOS</span>
             , backed by scalable services on Node.js, Firebase and AWS, from
             first design to store release.
@@ -61,7 +64,7 @@ const Hero = () => {
           <p className="mt-4 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm sm:justify-start">
             <span className="text-zinc-400">Currently</span>
             <span className="font-medium text-zinc-900">
-              Software Developer @ Thaiseva
+              Flutter Developer Intern @ HealthTick
             </span>
           </p>
 
